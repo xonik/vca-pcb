@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE eagle SYSTEM "eagle.dtd">
-<eagle version="9.6.2">
+<eagle version="9.7.0">
 <drawing>
 <settings>
 <setting alwaysvectorfont="no"/>
@@ -9,13 +9,13 @@
 <grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
 <layer number="1" name="Top" color="4" fill="1" visible="no" active="no"/>
-<layer number="2" name="Route2" color="1" fill="3" visible="no" active="no"/>
-<layer number="15" name="Route15" color="4" fill="6" visible="no" active="no"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
 <layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
 <layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
 <layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
 <layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
-<layer number="20" name="Dimension" color="15" fill="1" visible="no" active="no"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="no"/>
 <layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
 <layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
 <layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
@@ -49,7 +49,7 @@
 <layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
 <layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
 <layer number="53" name="tGND_GNDA" color="7" fill="9" visible="no" active="no"/>
-<layer number="54" name="bGND_GNDA" color="1" fill="9" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="9" visible="no" active="no"/>
 <layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
 <layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
 <layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
@@ -65,8 +65,8 @@
 <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="98" name="Guide" color="6" fill="1" visible="no" active="yes"/>
-<layer number="99" name="SpiceOrder" color="5" fill="1" visible="no" active="yes"/>
-<layer number="100" name="AnalogFill" color="16" fill="1" visible="no" active="yes"/>
+<layer number="99" name="SpiceOrder" color="7" fill="1" visible="no" active="yes"/>
+<layer number="100" name="AnalogFill" color="7" fill="1" visible="no" active="yes"/>
 <layer number="101" name="Patch_Top" color="7" fill="1" visible="no" active="no"/>
 <layer number="102" name="Vscore" color="7" fill="1" visible="no" active="yes"/>
 <layer number="103" name="Accent_neu" color="7" fill="1" visible="no" active="yes"/>
@@ -99,10 +99,10 @@
 <layer number="130" name="SMDSTROOK" color="7" fill="1" visible="no" active="yes"/>
 <layer number="131" name="tAdjust" color="7" fill="1" visible="no" active="yes"/>
 <layer number="132" name="bAdjust" color="7" fill="1" visible="no" active="yes"/>
-<layer number="133" name="BGA_CORE_SUP" color="12" fill="1" visible="no" active="yes"/>
-<layer number="134" name="BGA_GND" color="1" fill="1" visible="no" active="yes"/>
-<layer number="135" name="BGA_NC" color="8" fill="1" visible="no" active="yes"/>
-<layer number="136" name="BGA_DED" color="14" fill="1" visible="no" active="yes"/>
+<layer number="133" name="BGA_CORE_SUP" color="7" fill="1" visible="no" active="yes"/>
+<layer number="134" name="BGA_GND" color="7" fill="1" visible="no" active="yes"/>
+<layer number="135" name="BGA_NC" color="7" fill="1" visible="no" active="yes"/>
+<layer number="136" name="BGA_DED" color="7" fill="1" visible="no" active="yes"/>
 <layer number="144" name="Drill_legend" color="7" fill="1" visible="no" active="yes"/>
 <layer number="150" name="Notes" color="7" fill="1" visible="no" active="yes"/>
 <layer number="151" name="HeatSink" color="7" fill="1" visible="no" active="yes"/>
@@ -111,9 +111,9 @@
 <layer number="154" name="FabDoc2" color="7" fill="1" visible="no" active="yes"/>
 <layer number="155" name="FabDoc3" color="7" fill="1" visible="no" active="yes"/>
 <layer number="199" name="Contour" color="7" fill="1" visible="no" active="yes"/>
-<layer number="200" name="200bmp" color="1" fill="10" visible="no" active="no"/>
-<layer number="201" name="201bmp" color="2" fill="1" visible="no" active="no"/>
-<layer number="202" name="202bmp" color="3" fill="1" visible="no" active="no"/>
+<layer number="200" name="200bmp" color="7" fill="10" visible="no" active="no"/>
+<layer number="201" name="201bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="202" name="202bmp" color="7" fill="1" visible="no" active="no"/>
 <layer number="203" name="203bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="204" name="204bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="205" name="205bmp" color="7" fill="1" visible="no" active="yes"/>
@@ -128,14 +128,14 @@
 <layer number="214" name="214bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="215" name="215bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="216" name="BottomExtra" color="7" fill="1" visible="no" active="yes"/>
-<layer number="217" name="217bmp" color="18" fill="1" visible="no" active="no"/>
-<layer number="218" name="218bmp" color="19" fill="1" visible="no" active="no"/>
-<layer number="219" name="219bmp" color="20" fill="1" visible="no" active="no"/>
-<layer number="220" name="220bmp" color="21" fill="1" visible="no" active="no"/>
-<layer number="221" name="221bmp" color="22" fill="1" visible="no" active="no"/>
-<layer number="222" name="222bmp" color="23" fill="1" visible="no" active="no"/>
-<layer number="223" name="223bmp" color="24" fill="1" visible="no" active="no"/>
-<layer number="224" name="224bmp" color="25" fill="1" visible="no" active="no"/>
+<layer number="217" name="217bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="218" name="218bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="219" name="219bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="220" name="220bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="221" name="221bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="222" name="222bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="223" name="223bmp" color="7" fill="1" visible="no" active="no"/>
+<layer number="224" name="224bmp" color="7" fill="1" visible="no" active="no"/>
 <layer number="225" name="225bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="226" name="226bmp" color="7" fill="1" visible="no" active="yes"/>
 <layer number="227" name="227bmp" color="7" fill="1" visible="no" active="yes"/>
@@ -5140,9 +5140,9 @@ Source: http://ww1.microchip.com/downloads/en/DeviceDoc/40039E.pdf</description>
 <text x="-20.32" y="-4.191" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
 <rectangle x1="-16.764" y1="-0.254" x2="-16.256" y2="0.254" layer="51"/>
 <rectangle x1="-19.304" y1="-0.254" x2="-18.796" y2="0.254" layer="51"/>
-<polygon width="0.1524" layer="21">
-<vertex x="-20.32" y="0.635"/>
+<polygon width="0.1524" layer="21" pour="solid">
 <vertex x="-20.32" y="1.27"/>
+<vertex x="-20.32" y="0.635"/>
 <vertex x="-19.685" y="1.27"/>
 </polygon>
 <rectangle x1="-14.224" y1="-0.254" x2="-13.716" y2="0.254" layer="51"/>
@@ -6146,23 +6146,23 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <smd name="2" x="0.5207" y="0" dx="0.6604" dy="1.27" layer="1" cream="no"/>
 <text x="0" y="1.143" size="0.6096" layer="25" font="vector" ratio="20" align="bottom-center">&gt;NAME</text>
 <text x="0" y="-1.143" size="0.6096" layer="27" font="vector" ratio="20" align="top-center">&gt;VALUE</text>
-<polygon width="0.127" layer="29">
-<vertex x="-0.1905" y="0.127"/>
-<vertex x="0.1905" y="0.127"/>
-<vertex x="0.1905" y="-0.127"/>
+<polygon width="0.127" layer="29" pour="solid">
 <vertex x="-0.1905" y="-0.127"/>
+<vertex x="0.1905" y="-0.127"/>
+<vertex x="0.1905" y="0.127"/>
+<vertex x="-0.1905" y="0.127"/>
 </polygon>
-<polygon width="0.0127" layer="1">
-<vertex x="-0.6985" y="0.127"/>
-<vertex x="0.0254" y="0.127"/>
-<vertex x="0.0254" y="-0.127"/>
+<polygon width="0.0127" layer="1" pour="solid">
 <vertex x="-0.6985" y="-0.127"/>
+<vertex x="0.0254" y="-0.127"/>
+<vertex x="0.0254" y="0.127"/>
+<vertex x="-0.6985" y="0.127"/>
 </polygon>
-<polygon width="0.0127" layer="1">
-<vertex x="-0.0254" y="0.127"/>
-<vertex x="0.6985" y="0.127"/>
-<vertex x="0.6985" y="-0.127"/>
+<polygon width="0.0127" layer="1" pour="solid">
 <vertex x="-0.0254" y="-0.127"/>
+<vertex x="0.6985" y="-0.127"/>
+<vertex x="0.6985" y="0.127"/>
+<vertex x="-0.0254" y="0.127"/>
 </polygon>
 </package>
 <package name="SMT-JUMPER_2_NC_TRACE_SILK" urn="urn:adsk.eagle:footprint:39258/2" library_version="2">
@@ -6178,23 +6178,23 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <smd name="2" x="0.5207" y="0" dx="0.6604" dy="1.27" layer="1" cream="no"/>
 <text x="0" y="1.143" size="0.6096" layer="25" font="vector" ratio="20" align="bottom-center">&gt;NAME</text>
 <text x="0" y="-1.143" size="0.6096" layer="27" font="vector" ratio="20" align="top-center">&gt;VALUE</text>
-<polygon width="0.127" layer="29">
-<vertex x="-0.1905" y="0.127"/>
-<vertex x="0.1905" y="0.127"/>
-<vertex x="0.1905" y="-0.127"/>
+<polygon width="0.127" layer="29" pour="solid">
 <vertex x="-0.1905" y="-0.127"/>
+<vertex x="0.1905" y="-0.127"/>
+<vertex x="0.1905" y="0.127"/>
+<vertex x="-0.1905" y="0.127"/>
 </polygon>
-<polygon width="0.0127" layer="1">
-<vertex x="-0.6985" y="0.127"/>
-<vertex x="0.0254" y="0.127"/>
-<vertex x="0.0254" y="-0.127"/>
+<polygon width="0.0127" layer="1" pour="solid">
 <vertex x="-0.6985" y="-0.127"/>
+<vertex x="0.0254" y="-0.127"/>
+<vertex x="0.0254" y="0.127"/>
+<vertex x="-0.6985" y="0.127"/>
 </polygon>
-<polygon width="0.0127" layer="1">
-<vertex x="-0.0254" y="0.127"/>
-<vertex x="0.6985" y="0.127"/>
-<vertex x="0.6985" y="-0.127"/>
+<polygon width="0.0127" layer="1" pour="solid">
 <vertex x="-0.0254" y="-0.127"/>
+<vertex x="0.6985" y="-0.127"/>
+<vertex x="0.6985" y="0.127"/>
+<vertex x="-0.0254" y="0.127"/>
 </polygon>
 </package>
 <package name="SMT-JUMPER_2_NO_NO-SILK" urn="urn:adsk.eagle:footprint:39252/1" library_version="2">
@@ -6208,21 +6208,85 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <smd name="2" x="1.27" y="0" dx="0.3048" dy="0.1524" layer="1" roundness="20" rot="R90" stop="no" thermals="no" cream="no"/>
 <text x="0" y="1.9685" size="0.6096" layer="25" font="vector" ratio="20" align="bottom-center">&gt;NAME</text>
 <text x="0" y="-1.9685" size="0.6096" layer="27" font="vector" ratio="20" align="top-center">&gt;VALUE</text>
-<polygon width="0.00508125" layer="1">
-<vertex x="0.111125" y="-1.42875" curve="85"/>
-<vertex x="1.381125" y="0" curve="85"/>
+<polygon width="0.00508125" layer="1" pour="solid">
 <vertex x="0.111125" y="1.42875"/>
+<vertex x="0.111125" y="-1.42875"/>
+<vertex x="0.340103125" y="-1.385946875"/>
+<vertex x="0.558946875" y="-1.306146875"/>
+<vertex x="0.761728125" y="-1.191528125"/>
+<vertex x="0.942971875" y="-1.045165625"/>
+<vertex x="1.097725" y="-0.8710625"/>
+<vertex x="1.2218125" y="-0.67393125"/>
+<vertex x="1.311871875" y="-0.459103125"/>
+<vertex x="1.365459375" y="-0.2324125"/>
+<vertex x="1.381125" y="0"/>
+<vertex x="1.365459375" y="0.2324125"/>
+<vertex x="1.311871875" y="0.459103125"/>
+<vertex x="1.2218125" y="0.67393125"/>
+<vertex x="1.097725" y="0.8710625"/>
+<vertex x="0.942971875" y="1.045165625"/>
+<vertex x="0.761728125" y="1.191528125"/>
+<vertex x="0.558946875" y="1.306146875"/>
+<vertex x="0.340103125" y="1.385946875"/>
 </polygon>
-<polygon width="0.00508125" layer="1">
+<polygon width="0.00508125" layer="1" pour="solid">
+<vertex x="-0.340103125" y="-1.385946875"/>
+<vertex x="-0.111125" y="-1.42875"/>
 <vertex x="-0.111125" y="1.42875"/>
-<vertex x="-0.111125" y="-1.42875" curve="-85"/>
-<vertex x="-1.381125" y="0" curve="-85"/>
+<vertex x="-0.340103125" y="1.385946875"/>
+<vertex x="-0.558946875" y="1.306146875"/>
+<vertex x="-0.761728125" y="1.191528125"/>
+<vertex x="-0.942971875" y="1.045165625"/>
+<vertex x="-1.097725" y="0.8710625"/>
+<vertex x="-1.2218125" y="0.67393125"/>
+<vertex x="-1.311871875" y="0.459103125"/>
+<vertex x="-1.365459375" y="0.2324125"/>
+<vertex x="-1.381125" y="0"/>
+<vertex x="-1.365459375" y="-0.2324125"/>
+<vertex x="-1.311871875" y="-0.459103125"/>
+<vertex x="-1.2218125" y="-0.67393125"/>
+<vertex x="-1.097725" y="-0.8710625"/>
+<vertex x="-0.942971875" y="-1.045165625"/>
+<vertex x="-0.761728125" y="-1.191528125"/>
+<vertex x="-0.558946875" y="-1.306146875"/>
 </polygon>
-<polygon width="0.2032" layer="29">
-<vertex x="0" y="1.42875" curve="-90"/>
-<vertex x="1.42875" y="0" curve="-90"/>
-<vertex x="0" y="-1.42875" curve="-90"/>
-<vertex x="-1.42875" y="0" curve="-90"/>
+<polygon width="0.2032" layer="29" pour="solid">
+<vertex x="-0.248109375" y="-1.407040625"/>
+<vertex x="0" y="-1.428746875"/>
+<vertex x="0.248109375" y="-1.407040625"/>
+<vertex x="0.4886625" y="-1.342584375"/>
+<vertex x="0.714371875" y="-1.2373375"/>
+<vertex x="0.9183875" y="-1.09448125"/>
+<vertex x="1.09448125" y="-0.9183875"/>
+<vertex x="1.2373375" y="-0.714371875"/>
+<vertex x="1.342584375" y="-0.4886625"/>
+<vertex x="1.407040625" y="-0.248109375"/>
+<vertex x="1.428746875" y="0"/>
+<vertex x="1.407040625" y="0.248109375"/>
+<vertex x="1.342584375" y="0.4886625"/>
+<vertex x="1.2373375" y="0.714371875"/>
+<vertex x="1.09448125" y="0.9183875"/>
+<vertex x="0.9183875" y="1.09448125"/>
+<vertex x="0.714371875" y="1.2373375"/>
+<vertex x="0.4886625" y="1.342584375"/>
+<vertex x="0.248109375" y="1.407040625"/>
+<vertex x="0" y="1.428746875"/>
+<vertex x="-0.248109375" y="1.407040625"/>
+<vertex x="-0.4886625" y="1.342584375"/>
+<vertex x="-0.714371875" y="1.2373375"/>
+<vertex x="-0.9183875" y="1.09448125"/>
+<vertex x="-1.09448125" y="0.9183875"/>
+<vertex x="-1.2373375" y="0.714371875"/>
+<vertex x="-1.342584375" y="0.4886625"/>
+<vertex x="-1.407040625" y="0.248109375"/>
+<vertex x="-1.428746875" y="0"/>
+<vertex x="-1.407040625" y="-0.248109375"/>
+<vertex x="-1.342584375" y="-0.4886625"/>
+<vertex x="-1.2373375" y="-0.714371875"/>
+<vertex x="-1.09448125" y="-0.9183875"/>
+<vertex x="-0.9183875" y="-1.09448125"/>
+<vertex x="-0.714371875" y="-1.2373375"/>
+<vertex x="-0.4886625" y="-1.342584375"/>
 </polygon>
 </package>
 <package name="SMT-JUMPER_2_NO_SILK" urn="urn:adsk.eagle:footprint:39254/1" library_version="2">
@@ -6244,21 +6308,85 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <smd name="2" x="1.27" y="0" dx="0.3048" dy="0.1524" layer="1" roundness="20" rot="R90" stop="no" thermals="no" cream="no"/>
 <text x="0" y="1.9685" size="0.6096" layer="25" font="vector" ratio="20" align="bottom-center">&gt;NAME</text>
 <text x="0" y="-1.9685" size="0.6096" layer="27" font="vector" ratio="20" align="top-center">&gt;VALUE</text>
-<polygon width="0.00508125" layer="1">
-<vertex x="0.111125" y="-1.42875" curve="85"/>
-<vertex x="1.381125" y="0" curve="85"/>
+<polygon width="0.00508125" layer="1" pour="solid">
 <vertex x="0.111125" y="1.42875"/>
+<vertex x="0.111125" y="-1.42875"/>
+<vertex x="0.340103125" y="-1.385946875"/>
+<vertex x="0.558946875" y="-1.306146875"/>
+<vertex x="0.761728125" y="-1.191528125"/>
+<vertex x="0.942971875" y="-1.045165625"/>
+<vertex x="1.097725" y="-0.8710625"/>
+<vertex x="1.2218125" y="-0.67393125"/>
+<vertex x="1.311871875" y="-0.459103125"/>
+<vertex x="1.365459375" y="-0.2324125"/>
+<vertex x="1.381125" y="0"/>
+<vertex x="1.365459375" y="0.2324125"/>
+<vertex x="1.311871875" y="0.459103125"/>
+<vertex x="1.2218125" y="0.67393125"/>
+<vertex x="1.097725" y="0.8710625"/>
+<vertex x="0.942971875" y="1.045165625"/>
+<vertex x="0.761728125" y="1.191528125"/>
+<vertex x="0.558946875" y="1.306146875"/>
+<vertex x="0.340103125" y="1.385946875"/>
 </polygon>
-<polygon width="0.00508125" layer="1">
+<polygon width="0.00508125" layer="1" pour="solid">
+<vertex x="-0.340103125" y="-1.385946875"/>
+<vertex x="-0.111125" y="-1.42875"/>
 <vertex x="-0.111125" y="1.42875"/>
-<vertex x="-0.111125" y="-1.42875" curve="-85"/>
-<vertex x="-1.381125" y="0" curve="-85"/>
+<vertex x="-0.340103125" y="1.385946875"/>
+<vertex x="-0.558946875" y="1.306146875"/>
+<vertex x="-0.761728125" y="1.191528125"/>
+<vertex x="-0.942971875" y="1.045165625"/>
+<vertex x="-1.097725" y="0.8710625"/>
+<vertex x="-1.2218125" y="0.67393125"/>
+<vertex x="-1.311871875" y="0.459103125"/>
+<vertex x="-1.365459375" y="0.2324125"/>
+<vertex x="-1.381125" y="0"/>
+<vertex x="-1.365459375" y="-0.2324125"/>
+<vertex x="-1.311871875" y="-0.459103125"/>
+<vertex x="-1.2218125" y="-0.67393125"/>
+<vertex x="-1.097725" y="-0.8710625"/>
+<vertex x="-0.942971875" y="-1.045165625"/>
+<vertex x="-0.761728125" y="-1.191528125"/>
+<vertex x="-0.558946875" y="-1.306146875"/>
 </polygon>
-<polygon width="0.2032" layer="29">
-<vertex x="0" y="1.42875" curve="-90"/>
-<vertex x="1.42875" y="0" curve="-90"/>
-<vertex x="0" y="-1.42875" curve="-90"/>
-<vertex x="-1.42875" y="0" curve="-90"/>
+<polygon width="0.2032" layer="29" pour="solid">
+<vertex x="-0.248109375" y="-1.407040625"/>
+<vertex x="0" y="-1.428746875"/>
+<vertex x="0.248109375" y="-1.407040625"/>
+<vertex x="0.4886625" y="-1.342584375"/>
+<vertex x="0.714371875" y="-1.2373375"/>
+<vertex x="0.9183875" y="-1.09448125"/>
+<vertex x="1.09448125" y="-0.9183875"/>
+<vertex x="1.2373375" y="-0.714371875"/>
+<vertex x="1.342584375" y="-0.4886625"/>
+<vertex x="1.407040625" y="-0.248109375"/>
+<vertex x="1.428746875" y="0"/>
+<vertex x="1.407040625" y="0.248109375"/>
+<vertex x="1.342584375" y="0.4886625"/>
+<vertex x="1.2373375" y="0.714371875"/>
+<vertex x="1.09448125" y="0.9183875"/>
+<vertex x="0.9183875" y="1.09448125"/>
+<vertex x="0.714371875" y="1.2373375"/>
+<vertex x="0.4886625" y="1.342584375"/>
+<vertex x="0.248109375" y="1.407040625"/>
+<vertex x="0" y="1.428746875"/>
+<vertex x="-0.248109375" y="1.407040625"/>
+<vertex x="-0.4886625" y="1.342584375"/>
+<vertex x="-0.714371875" y="1.2373375"/>
+<vertex x="-0.9183875" y="1.09448125"/>
+<vertex x="-1.09448125" y="0.9183875"/>
+<vertex x="-1.2373375" y="0.714371875"/>
+<vertex x="-1.342584375" y="0.4886625"/>
+<vertex x="-1.407040625" y="0.248109375"/>
+<vertex x="-1.428746875" y="0"/>
+<vertex x="-1.407040625" y="-0.248109375"/>
+<vertex x="-1.342584375" y="-0.4886625"/>
+<vertex x="-1.2373375" y="-0.714371875"/>
+<vertex x="-1.09448125" y="-0.9183875"/>
+<vertex x="-0.9183875" y="-1.09448125"/>
+<vertex x="-0.714371875" y="-1.2373375"/>
+<vertex x="-0.4886625" y="-1.342584375"/>
 </polygon>
 <circle x="0" y="0" radius="1.74625" width="0.2032" layer="21"/>
 </package>
@@ -6651,8 +6779,6 @@ here</text>
 <text x="279.4" y="-76.2" size="1.778" layer="97">NB: FX
 is inv
 here</text>
-<text x="-152.4" y="78.74" size="3.81" layer="91">R70 - noise gain: Decide value before
-ordering instead of having this.</text>
 <text x="106.68" y="-66.04" size="1.778" layer="91">NB: SVF Chain
 is inverting!</text>
 <text x="-7.62" y="12.7" size="1.778" layer="97">Add to increase
