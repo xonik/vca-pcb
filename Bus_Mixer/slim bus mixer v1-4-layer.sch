@@ -6760,6 +6760,14 @@ You are welcome to use this library for commercial purposes. For attribution, we
 <part name="JP4" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NO" device="_SILK" package3d_urn="urn:adsk.eagle:package:39279/1" value="JUMPER-SMT_2_NO_SILK-DNM"/>
 <part name="R98" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="47k"/>
 <part name="R99" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="47k"/>
+<part name="R100" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="100k"/>
+<part name="R101" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="100k"/>
+<part name="R102" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="100k"/>
+<part name="R103" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0402" package3d_urn="urn:adsk.eagle:package:23547/3" value="100k"/>
+<part name="B" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NO" device="_SILK" package3d_urn="urn:adsk.eagle:package:39279/1" value="JUMPER-SMT_2_NO_SILK-DNM"/>
+<part name="FX_B" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NO" device="_SILK" package3d_urn="urn:adsk.eagle:package:39279/1" value="JUMPER-SMT_2_NO_SILK-DNM"/>
+<part name="FX_A" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NO" device="_SILK" package3d_urn="urn:adsk.eagle:package:39279/1" value="JUMPER-SMT_2_NO_SILK-DNM"/>
+<part name="A" library="SparkFun-Jumpers" library_urn="urn:adsk.eagle:library:528" deviceset="JUMPER-SMT_2_NO" device="_SILK" package3d_urn="urn:adsk.eagle:package:39279/1" value="JUMPER-SMT_2_NO_SILK-DNM"/>
 </parts>
 <sheets>
 <sheet>
@@ -6785,6 +6793,13 @@ is inverting!</text>
 gain for noise</text>
 <text x="-152.4" y="96.52" size="3.81" layer="91">SOIC16 version available as Pre-order at
 JLCPCB, half price or less than TSSOP</text>
+<text x="-114.3" y="-104.14" size="3.81" layer="97">200k in / 47k out will give
+a 1/4 output, meaning
+two 5V in will give a sum
+of max 2.5V out to filters.
+
+Solder jumper to
+get 1/2 output</text>
 </plain>
 <instances>
 <instance part="R8" gate="G$1" x="-15.24" y="63.5" smashed="yes">
@@ -7182,21 +7197,21 @@ JLCPCB, half price or less than TSSOP</text>
 <instance part="GND25" gate="1" x="226.06" y="-93.98" smashed="yes">
 <attribute name="VALUE" x="223.52" y="-96.52" size="1.778" layer="96"/>
 </instance>
-<instance part="R32" gate="G$1" x="-15.24" y="-86.36" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-84.8614" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-84.582" size="1.778" layer="96"/>
+<instance part="R32" gate="G$1" x="-33.02" y="-86.36" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-84.8614" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-84.582" size="1.778" layer="96"/>
 </instance>
-<instance part="R35" gate="G$1" x="-15.24" y="-101.6" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-100.1014" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-99.822" size="1.778" layer="96"/>
+<instance part="R35" gate="G$1" x="-33.02" y="-101.6" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-100.1014" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-99.822" size="1.778" layer="96"/>
 </instance>
-<instance part="R26" gate="G$1" x="-15.24" y="-55.88" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-54.3814" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-54.102" size="1.778" layer="96"/>
+<instance part="R26" gate="G$1" x="-33.02" y="-55.88" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-54.3814" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-54.102" size="1.778" layer="96"/>
 </instance>
-<instance part="R29" gate="G$1" x="-15.24" y="-71.12" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-69.6214" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-69.342" size="1.778" layer="96"/>
+<instance part="R29" gate="G$1" x="-33.02" y="-71.12" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-69.6214" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-69.342" size="1.778" layer="96"/>
 </instance>
 <instance part="R52" gate="G$1" x="73.66" y="-96.52" smashed="yes" rot="R180">
 <attribute name="NAME" x="77.47" y="-98.0186" size="1.778" layer="95" rot="R180"/>
@@ -7206,37 +7221,37 @@ JLCPCB, half price or less than TSSOP</text>
 <attribute name="NAME" x="118.11" y="-72.6186" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="118.11" y="-67.818" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="R33" gate="G$1" x="-15.24" y="-88.9" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-92.4814" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-92.202" size="1.778" layer="96"/>
+<instance part="R33" gate="G$1" x="-33.02" y="-88.9" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-92.4814" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-92.202" size="1.778" layer="96"/>
 </instance>
-<instance part="R36" gate="G$1" x="-15.24" y="-104.14" smashed="yes">
-<attribute name="NAME" x="-13.97" y="-107.7214" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-19.05" y="-107.442" size="1.778" layer="96"/>
+<instance part="R36" gate="G$1" x="-33.02" y="-104.14" smashed="yes">
+<attribute name="NAME" x="-31.75" y="-107.7214" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-36.83" y="-107.442" size="1.778" layer="96"/>
 </instance>
-<instance part="R27" gate="G$1" x="-15.24" y="-58.42" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-62.0014" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-61.722" size="1.778" layer="96"/>
+<instance part="R27" gate="G$1" x="-33.02" y="-58.42" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-62.0014" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-61.722" size="1.778" layer="96"/>
 </instance>
-<instance part="R30" gate="G$1" x="-15.24" y="-73.66" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-77.2414" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-76.962" size="1.778" layer="96"/>
+<instance part="R30" gate="G$1" x="-33.02" y="-73.66" smashed="yes">
+<attribute name="NAME" x="-36.83" y="-77.2414" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-31.75" y="-76.962" size="1.778" layer="96"/>
 </instance>
 <instance part="R40" gate="G$1" x="5.08" y="-116.84" smashed="yes">
 <attribute name="NAME" x="1.27" y="-115.3414" size="1.778" layer="95"/>
 <attribute name="VALUE" x="1.27" y="-120.142" size="1.778" layer="96"/>
 </instance>
-<instance part="GND34" gate="1" x="-25.4" y="-91.44" smashed="yes">
-<attribute name="VALUE" x="-27.94" y="-93.98" size="1.778" layer="96"/>
+<instance part="GND34" gate="1" x="-43.18" y="-91.44" smashed="yes">
+<attribute name="VALUE" x="-45.72" y="-93.98" size="1.778" layer="96"/>
 </instance>
-<instance part="GND35" gate="1" x="-25.4" y="-106.68" smashed="yes">
-<attribute name="VALUE" x="-27.94" y="-109.22" size="1.778" layer="96"/>
+<instance part="GND35" gate="1" x="-43.18" y="-106.68" smashed="yes">
+<attribute name="VALUE" x="-45.72" y="-109.22" size="1.778" layer="96"/>
 </instance>
-<instance part="GND36" gate="1" x="-25.4" y="-60.96" smashed="yes">
-<attribute name="VALUE" x="-27.94" y="-63.5" size="1.778" layer="96"/>
+<instance part="GND36" gate="1" x="-43.18" y="-60.96" smashed="yes">
+<attribute name="VALUE" x="-45.72" y="-63.5" size="1.778" layer="96"/>
 </instance>
-<instance part="GND37" gate="1" x="-25.4" y="-76.2" smashed="yes">
-<attribute name="VALUE" x="-27.94" y="-78.74" size="1.778" layer="96"/>
+<instance part="GND37" gate="1" x="-43.18" y="-76.2" smashed="yes">
+<attribute name="VALUE" x="-45.72" y="-78.74" size="1.778" layer="96"/>
 </instance>
 <instance part="C15" gate="G$1" x="-7.62" y="-116.84" smashed="yes" rot="R90">
 <attribute name="NAME" x="-11.176" y="-121.539" size="1.778" layer="95"/>
@@ -7249,21 +7264,21 @@ JLCPCB, half price or less than TSSOP</text>
 <attribute name="NAME" x="27.94" y="-66.04" size="1.778" layer="94" rot="R180" align="bottom-center"/>
 <attribute name="VALUE" x="27.94" y="-121.92" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R28" gate="G$1" x="-15.24" y="-66.04" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-64.5414" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-64.262" size="1.778" layer="96"/>
+<instance part="R28" gate="G$1" x="-20.32" y="-66.04" smashed="yes">
+<attribute name="NAME" x="-24.13" y="-64.5414" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-19.05" y="-64.262" size="1.778" layer="96"/>
 </instance>
-<instance part="R31" gate="G$1" x="-15.24" y="-81.28" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-79.7814" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-79.502" size="1.778" layer="96"/>
+<instance part="R31" gate="G$1" x="-20.32" y="-81.28" smashed="yes">
+<attribute name="NAME" x="-24.13" y="-79.7814" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-19.05" y="-79.502" size="1.778" layer="96"/>
 </instance>
-<instance part="R34" gate="G$1" x="-15.24" y="-96.52" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-95.0214" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-94.742" size="1.778" layer="96"/>
+<instance part="R34" gate="G$1" x="-20.32" y="-96.52" smashed="yes">
+<attribute name="NAME" x="-24.13" y="-95.0214" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-19.05" y="-94.742" size="1.778" layer="96"/>
 </instance>
-<instance part="R37" gate="G$1" x="-15.24" y="-111.76" smashed="yes">
-<attribute name="NAME" x="-19.05" y="-110.2614" size="1.778" layer="95"/>
-<attribute name="VALUE" x="-13.97" y="-109.982" size="1.778" layer="96"/>
+<instance part="R37" gate="G$1" x="-20.32" y="-111.76" smashed="yes">
+<attribute name="NAME" x="-24.13" y="-110.2614" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-19.05" y="-109.982" size="1.778" layer="96"/>
 </instance>
 <instance part="IC1" gate="G$1" x="213.36" y="-162.56" smashed="yes">
 <attribute name="NAME" x="200.66" y="-138.43" size="1.778" layer="95"/>
@@ -7647,6 +7662,34 @@ JLCPCB, half price or less than TSSOP</text>
 <attribute name="NAME" x="264.16" y="-14.605" size="1.778" layer="95"/>
 <attribute name="VALUE" x="264.16" y="-22.86" size="1.778" layer="96"/>
 </instance>
+<instance part="R100" gate="G$1" x="-7.62" y="-66.04" smashed="yes">
+<attribute name="NAME" x="-11.43" y="-64.5414" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-3.81" y="-64.262" size="1.778" layer="96"/>
+</instance>
+<instance part="R101" gate="G$1" x="-7.62" y="-81.28" smashed="yes">
+<attribute name="NAME" x="-11.43" y="-79.7814" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-3.81" y="-79.502" size="1.778" layer="96"/>
+</instance>
+<instance part="R102" gate="G$1" x="-7.62" y="-96.52" smashed="yes">
+<attribute name="NAME" x="-11.43" y="-95.0214" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-3.81" y="-94.742" size="1.778" layer="96"/>
+</instance>
+<instance part="R103" gate="G$1" x="-7.62" y="-111.76" smashed="yes">
+<attribute name="NAME" x="-11.43" y="-110.2614" size="1.778" layer="95"/>
+<attribute name="VALUE" x="-3.81" y="-109.982" size="1.778" layer="96"/>
+</instance>
+<instance part="B" gate="G$1" x="-20.32" y="-60.96" smashed="yes">
+<attribute name="NAME" x="-20.32" y="-58.166" size="1.778" layer="95" font="vector" align="center"/>
+</instance>
+<instance part="FX_B" gate="G$1" x="-20.32" y="-76.2" smashed="yes">
+<attribute name="NAME" x="-20.32" y="-73.406" size="1.778" layer="95" font="vector" align="center"/>
+</instance>
+<instance part="FX_A" gate="G$1" x="-20.32" y="-91.44" smashed="yes">
+<attribute name="NAME" x="-20.32" y="-88.646" size="1.778" layer="95" font="vector" align="center"/>
+</instance>
+<instance part="A" gate="G$1" x="-20.32" y="-106.68" smashed="yes">
+<attribute name="NAME" x="-20.32" y="-103.886" size="1.778" layer="95" font="vector" align="center"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -7785,22 +7828,22 @@ JLCPCB, half price or less than TSSOP</text>
 <segment>
 <pinref part="R36" gate="G$1" pin="1"/>
 <pinref part="GND35" gate="1" pin="GND"/>
-<wire x1="-20.32" y1="-104.14" x2="-25.4" y2="-104.14" width="0.1524" layer="91"/>
+<wire x1="-38.1" y1="-104.14" x2="-43.18" y2="-104.14" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="GND34" gate="1" pin="GND"/>
 <pinref part="R33" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-88.9" x2="-25.4" y2="-88.9" width="0.1524" layer="91"/>
+<wire x1="-38.1" y1="-88.9" x2="-43.18" y2="-88.9" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="R30" gate="G$1" pin="1"/>
 <pinref part="GND37" gate="1" pin="GND"/>
-<wire x1="-20.32" y1="-73.66" x2="-25.4" y2="-73.66" width="0.1524" layer="91"/>
+<wire x1="-38.1" y1="-73.66" x2="-43.18" y2="-73.66" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="GND36" gate="1" pin="GND"/>
 <pinref part="R27" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-58.42" x2="-25.4" y2="-58.42" width="0.1524" layer="91"/>
+<wire x1="-38.1" y1="-58.42" x2="-43.18" y2="-58.42" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="C15" gate="G$1" pin="1"/>
@@ -8525,8 +8568,11 @@ JLCPCB, half price or less than TSSOP</text>
 </segment>
 <segment>
 <pinref part="R37" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-111.76" x2="-33.02" y2="-111.76" width="0.1524" layer="91"/>
-<label x="-33.02" y="-111.76" size="1.778" layer="95"/>
+<wire x1="-25.4" y1="-111.76" x2="-50.8" y2="-111.76" width="0.1524" layer="91"/>
+<label x="-50.8" y="-111.76" size="1.778" layer="95"/>
+<pinref part="A" gate="G$1" pin="1"/>
+<wire x1="-25.4" y1="-106.68" x2="-25.4" y2="-111.76" width="0.1524" layer="91"/>
+<junction x="-25.4" y="-111.76"/>
 </segment>
 <segment>
 <label x="-88.9" y="5.08" size="1.778" layer="95"/>
@@ -8788,8 +8834,11 @@ JLCPCB, half price or less than TSSOP</text>
 </segment>
 <segment>
 <pinref part="R28" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-66.04" x2="-33.02" y2="-66.04" width="0.1524" layer="91"/>
-<label x="-33.02" y="-66.04" size="1.778" layer="95"/>
+<wire x1="-25.4" y1="-66.04" x2="-50.8" y2="-66.04" width="0.1524" layer="91"/>
+<label x="-50.8" y="-66.04" size="1.778" layer="95"/>
+<pinref part="B" gate="G$1" pin="1"/>
+<wire x1="-25.4" y1="-60.96" x2="-25.4" y2="-66.04" width="0.1524" layer="91"/>
+<junction x="-25.4" y="-66.04"/>
 </segment>
 <segment>
 <label x="-88.9" y="2.54" size="1.778" layer="95"/>
@@ -9190,8 +9239,11 @@ JLCPCB, half price or less than TSSOP</text>
 </segment>
 <segment>
 <pinref part="R31" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-81.28" x2="-33.02" y2="-81.28" width="0.1524" layer="91"/>
-<label x="-33.02" y="-81.28" size="1.778" layer="95"/>
+<wire x1="-25.4" y1="-81.28" x2="-50.8" y2="-81.28" width="0.1524" layer="91"/>
+<label x="-50.8" y="-81.28" size="1.778" layer="95"/>
+<pinref part="FX_B" gate="G$1" pin="1"/>
+<wire x1="-25.4" y1="-76.2" x2="-25.4" y2="-81.28" width="0.1524" layer="91"/>
+<junction x="-25.4" y="-81.28"/>
 </segment>
 </net>
 <net name="SUM_FX_A" class="0">
@@ -9211,8 +9263,11 @@ JLCPCB, half price or less than TSSOP</text>
 </segment>
 <segment>
 <pinref part="R34" gate="G$1" pin="1"/>
-<wire x1="-20.32" y1="-96.52" x2="-33.02" y2="-96.52" width="0.1524" layer="91"/>
-<label x="-33.02" y="-96.52" size="1.778" layer="95"/>
+<wire x1="-25.4" y1="-96.52" x2="-50.8" y2="-96.52" width="0.1524" layer="91"/>
+<label x="-50.8" y="-96.52" size="1.778" layer="95"/>
+<pinref part="FX_A" gate="G$1" pin="1"/>
+<wire x1="-25.4" y1="-91.44" x2="-25.4" y2="-96.52" width="0.1524" layer="91"/>
+<junction x="-25.4" y="-96.52"/>
 </segment>
 </net>
 <net name="OUT_A" class="0">
@@ -9261,34 +9316,34 @@ JLCPCB, half price or less than TSSOP</text>
 <segment>
 <pinref part="R30" gate="G$1" pin="2"/>
 <pinref part="R29" gate="G$1" pin="2"/>
-<wire x1="-10.16" y1="-71.12" x2="-10.16" y2="-73.66" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="-71.12" x2="-27.94" y2="-73.66" width="0.1524" layer="91"/>
 <wire x1="7.62" y1="-71.12" x2="7.62" y2="-81.28" width="0.1524" layer="91"/>
 <wire x1="7.62" y1="-81.28" x2="12.7" y2="-81.28" width="0.1524" layer="91"/>
-<wire x1="-10.16" y1="-71.12" x2="7.62" y2="-71.12" width="0.1524" layer="91"/>
-<junction x="-10.16" y="-71.12"/>
+<wire x1="-27.94" y1="-71.12" x2="7.62" y2="-71.12" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="CV2"/>
+<junction x="-27.94" y="-71.12"/>
 </segment>
 </net>
 <net name="N$13" class="0">
 <segment>
 <pinref part="R33" gate="G$1" pin="2"/>
 <pinref part="R32" gate="G$1" pin="2"/>
-<wire x1="-10.16" y1="-86.36" x2="-10.16" y2="-88.9" width="0.1524" layer="91"/>
-<junction x="-10.16" y="-86.36"/>
+<wire x1="-27.94" y1="-86.36" x2="-27.94" y2="-88.9" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="CV3"/>
-<wire x1="-10.16" y1="-86.36" x2="2.54" y2="-86.36" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="-86.36" x2="2.54" y2="-86.36" width="0.1524" layer="91"/>
 <wire x1="2.54" y1="-86.36" x2="2.54" y2="-91.44" width="0.1524" layer="91"/>
 <wire x1="2.54" y1="-91.44" x2="12.7" y2="-91.44" width="0.1524" layer="91"/>
+<junction x="-27.94" y="-86.36"/>
 </segment>
 </net>
 <net name="N$15" class="0">
 <segment>
 <pinref part="R36" gate="G$1" pin="2"/>
 <pinref part="R35" gate="G$1" pin="2"/>
-<wire x1="-10.16" y1="-101.6" x2="-10.16" y2="-104.14" width="0.1524" layer="91"/>
-<junction x="-10.16" y="-101.6"/>
-<wire x1="-10.16" y1="-101.6" x2="12.7" y2="-101.6" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="-101.6" x2="-27.94" y2="-104.14" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="-101.6" x2="12.7" y2="-101.6" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="CV4"/>
+<junction x="-27.94" y="-101.6"/>
 </segment>
 </net>
 <net name="N$16" class="0">
@@ -9302,57 +9357,57 @@ JLCPCB, half price or less than TSSOP</text>
 <segment>
 <pinref part="R27" gate="G$1" pin="2"/>
 <pinref part="R26" gate="G$1" pin="2"/>
-<wire x1="-10.16" y1="-55.88" x2="-10.16" y2="-58.42" width="0.1524" layer="91"/>
+<wire x1="-27.94" y1="-55.88" x2="-27.94" y2="-58.42" width="0.1524" layer="91"/>
 <wire x1="12.7" y1="-55.88" x2="12.7" y2="-71.12" width="0.1524" layer="91"/>
-<wire x1="-10.16" y1="-55.88" x2="12.7" y2="-55.88" width="0.1524" layer="91"/>
-<junction x="-10.16" y="-55.88"/>
+<wire x1="-27.94" y1="-55.88" x2="12.7" y2="-55.88" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="CV1"/>
 <label x="-5.08" y="-55.88" size="1.778" layer="95"/>
+<junction x="-27.94" y="-55.88"/>
 </segment>
 </net>
 <net name="IN_O2" class="0">
 <segment>
 <wire x1="10.16" y1="-66.04" x2="10.16" y2="-76.2" width="0.1524" layer="91"/>
 <wire x1="10.16" y1="-76.2" x2="12.7" y2="-76.2" width="0.1524" layer="91"/>
-<wire x1="10.16" y1="-66.04" x2="-10.16" y2="-66.04" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="IN1"/>
-<label x="-5.08" y="-66.04" size="1.778" layer="95"/>
-<pinref part="R28" gate="G$1" pin="2"/>
+<label x="-2.54" y="-66.04" size="1.778" layer="95"/>
+<wire x1="10.16" y1="-66.04" x2="-2.54" y2="-66.04" width="0.1524" layer="91"/>
+<pinref part="R100" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="IN_O4" class="0">
 <segment>
-<wire x1="-10.16" y1="-81.28" x2="5.08" y2="-81.28" width="0.1524" layer="91"/>
 <wire x1="5.08" y1="-81.28" x2="5.08" y2="-86.36" width="0.1524" layer="91"/>
 <wire x1="5.08" y1="-86.36" x2="12.7" y2="-86.36" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="IN2"/>
-<label x="-5.08" y="-81.28" size="1.778" layer="95"/>
-<pinref part="R31" gate="G$1" pin="2"/>
+<label x="-2.54" y="-81.28" size="1.778" layer="95"/>
+<pinref part="R101" gate="G$1" pin="2"/>
+<wire x1="-2.54" y1="-81.28" x2="5.08" y2="-81.28" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="IN_O3" class="0">
 <segment>
-<wire x1="-10.16" y1="-96.52" x2="12.7" y2="-96.52" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="IN3"/>
-<label x="-5.08" y="-96.52" size="1.778" layer="95"/>
-<pinref part="R34" gate="G$1" pin="2"/>
+<label x="-2.54" y="-96.52" size="1.778" layer="95"/>
+<pinref part="R102" gate="G$1" pin="2"/>
+<wire x1="-2.54" y1="-96.52" x2="12.7" y2="-96.52" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="IN_O1" class="0">
 <segment>
-<wire x1="-10.16" y1="-111.76" x2="5.08" y2="-111.76" width="0.1524" layer="91"/>
 <wire x1="5.08" y1="-111.76" x2="5.08" y2="-106.68" width="0.1524" layer="91"/>
 <pinref part="DA1" gate="G$1" pin="IN4"/>
 <wire x1="5.08" y1="-106.68" x2="12.7" y2="-106.68" width="0.1524" layer="91"/>
-<label x="-5.08" y="-111.76" size="1.778" layer="95"/>
-<pinref part="R37" gate="G$1" pin="2"/>
+<label x="-2.54" y="-111.76" size="1.778" layer="95"/>
+<pinref part="R103" gate="G$1" pin="2"/>
+<wire x1="-2.54" y1="-111.76" x2="5.08" y2="-111.76" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="CV_B_WET" class="0">
 <segment>
 <pinref part="R29" gate="G$1" pin="1"/>
-<wire x1="-33.02" y1="-71.12" x2="-20.32" y2="-71.12" width="0.1524" layer="91"/>
-<label x="-33.02" y="-71.12" size="1.778" layer="95"/>
+<wire x1="-50.8" y1="-71.12" x2="-38.1" y2="-71.12" width="0.1524" layer="91"/>
+<label x="-50.8" y="-71.12" size="1.778" layer="95"/>
 </segment>
 <segment>
 <wire x1="-91.44" y1="-25.4" x2="-71.12" y2="-25.4" width="0.1524" layer="91"/>
@@ -9363,8 +9418,8 @@ JLCPCB, half price or less than TSSOP</text>
 <net name="CV_A_WET" class="0">
 <segment>
 <pinref part="R32" gate="G$1" pin="1"/>
-<wire x1="-33.02" y1="-86.36" x2="-20.32" y2="-86.36" width="0.1524" layer="91"/>
-<label x="-33.02" y="-86.36" size="1.778" layer="95"/>
+<wire x1="-50.8" y1="-86.36" x2="-38.1" y2="-86.36" width="0.1524" layer="91"/>
+<label x="-50.8" y="-86.36" size="1.778" layer="95"/>
 </segment>
 <segment>
 <wire x1="-91.44" y1="-22.86" x2="-71.12" y2="-22.86" width="0.1524" layer="91"/>
@@ -9375,8 +9430,8 @@ JLCPCB, half price or less than TSSOP</text>
 <net name="CV_A_DRY" class="0">
 <segment>
 <pinref part="R35" gate="G$1" pin="1"/>
-<wire x1="-33.02" y1="-101.6" x2="-20.32" y2="-101.6" width="0.1524" layer="91"/>
-<label x="-33.02" y="-101.6" size="1.778" layer="95"/>
+<wire x1="-50.8" y1="-101.6" x2="-38.1" y2="-101.6" width="0.1524" layer="91"/>
+<label x="-50.8" y="-101.6" size="1.778" layer="95"/>
 </segment>
 <segment>
 <label x="-88.9" y="0" size="1.778" layer="95"/>
@@ -9551,8 +9606,8 @@ JLCPCB, half price or less than TSSOP</text>
 <net name="CV_B_DRY" class="0">
 <segment>
 <pinref part="R26" gate="G$1" pin="1"/>
-<wire x1="-33.02" y1="-55.88" x2="-20.32" y2="-55.88" width="0.1524" layer="91"/>
-<label x="-33.02" y="-55.88" size="1.778" layer="95"/>
+<wire x1="-50.8" y1="-55.88" x2="-38.1" y2="-55.88" width="0.1524" layer="91"/>
+<label x="-50.8" y="-55.88" size="1.778" layer="95"/>
 </segment>
 <segment>
 <wire x1="-91.44" y1="-15.24" x2="-71.12" y2="-15.24" width="0.1524" layer="91"/>
@@ -9923,6 +9978,50 @@ JLCPCB, half price or less than TSSOP</text>
 <junction x="127" y="-132.08"/>
 <wire x1="127" y1="-132.08" x2="127" y2="-124.46" width="0.1524" layer="91"/>
 <wire x1="127" y1="-124.46" x2="132.08" y2="-124.46" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$39" class="0">
+<segment>
+<pinref part="R28" gate="G$1" pin="2"/>
+<pinref part="R100" gate="G$1" pin="1"/>
+<wire x1="-12.7" y1="-66.04" x2="-15.24" y2="-66.04" width="0.1524" layer="91"/>
+<pinref part="B" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-60.96" x2="-12.7" y2="-60.96" width="0.1524" layer="91"/>
+<wire x1="-12.7" y1="-60.96" x2="-12.7" y2="-66.04" width="0.1524" layer="91"/>
+<junction x="-12.7" y="-66.04"/>
+</segment>
+</net>
+<net name="N$40" class="0">
+<segment>
+<pinref part="R31" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-81.28" x2="-12.7" y2="-81.28" width="0.1524" layer="91"/>
+<pinref part="R101" gate="G$1" pin="1"/>
+<pinref part="FX_B" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-76.2" x2="-12.7" y2="-76.2" width="0.1524" layer="91"/>
+<wire x1="-12.7" y1="-76.2" x2="-12.7" y2="-81.28" width="0.1524" layer="91"/>
+<junction x="-12.7" y="-81.28"/>
+</segment>
+</net>
+<net name="N$41" class="0">
+<segment>
+<pinref part="R34" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-96.52" x2="-12.7" y2="-96.52" width="0.1524" layer="91"/>
+<pinref part="R102" gate="G$1" pin="1"/>
+<pinref part="FX_A" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-91.44" x2="-12.7" y2="-91.44" width="0.1524" layer="91"/>
+<wire x1="-12.7" y1="-91.44" x2="-12.7" y2="-96.52" width="0.1524" layer="91"/>
+<junction x="-12.7" y="-96.52"/>
+</segment>
+</net>
+<net name="N$42" class="0">
+<segment>
+<pinref part="R37" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-111.76" x2="-12.7" y2="-111.76" width="0.1524" layer="91"/>
+<pinref part="R103" gate="G$1" pin="1"/>
+<pinref part="A" gate="G$1" pin="2"/>
+<wire x1="-15.24" y1="-106.68" x2="-12.7" y2="-106.68" width="0.1524" layer="91"/>
+<wire x1="-12.7" y1="-106.68" x2="-12.7" y2="-111.76" width="0.1524" layer="91"/>
+<junction x="-12.7" y="-111.76"/>
 </segment>
 </net>
 </nets>
